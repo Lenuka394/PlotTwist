@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PlotTwist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div id="login">
+  <h1>Login</h1>
+  <input type="password" id="passwordInput" placeholder="Password">
+  <button id="loginBtn">Enter</button>
+</div>
+
+<!-- MAIN MENU -->
+<div id="mainMenu" style="display:none">
+  <h1>📖 PlotTwist</h1>
+  <button id="newStoryBtn">New Story</button>
+  <button id="openStoryBtn">Open Story</button>
+  <button id="toggleDarkMenu">🌙 Dark Mode</button>
+</div>
+
+<!-- APP -->
+<div id="app" style="display:none">
+  <button id="exitBtn">⬅ Exit to Main Menu</button>
+  <input type="text" id="storyTitle" placeholder="Enter your story title..." />
+
+  <div id="controls">
+    <label for="chapterSelect">Chapter:</label>
+    <select id="chapterSelect"></select>
+    <input type="text" id="chapterNameInput" placeholder="Rename chapter" />
+    <button id="renameChapter">Rename</button>
+    <button id="newChapter">+ New Chapter</button>
+  </div>
+
+  <textarea id="editor" placeholder="Start writing here..."></textarea>
+
+  <div id="info">
+    Word count: <span id="count">0</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

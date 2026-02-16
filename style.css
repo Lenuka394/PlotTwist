@@ -1,0 +1,53 @@
+body {
+  font-family: Georgia, serif;
+  background: #faf7f2;
+  color: #000;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+input, select, button, textarea {
+  font-size: 16px;
+  padding: 8px;
+  margin: 5px;
+}
+
+#editor {
+  width: 85%;
+  height: 60vh;
+  border: none;
+  border-radius: 8px;
+  resize: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 10px;
+}
+
+#info {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#controls {
+  margin-bottom: 10px;
+}
+
+/* Dark mode */
+body.dark {
+  background: #1e1e1e;
+  color: #eee;
+}
+
+body.dark #editor {
+  background: #333;
+  color: #eee;
+}
+
+body.dark input, body.dark select, body.dark button {
+  background: #555;
+  color: #eee;
+  border: none;
+}
